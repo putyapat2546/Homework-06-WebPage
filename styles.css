@@ -1,0 +1,240 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  background-color: silver;
+}
+
+a {
+  text-decoration: none;
+  /* border: 1px dashed red; */
+  color: black;
+}
+
+.tag {
+  display: flex;
+  justify-content: flex-end;
+    /* border: 1px dashed red; */
+    gap: 10px;
+    margin-inline: 10px;
+    font-size: 12px;
+}
+
+.containerall {
+  width: 700px;
+  background-color: whitesmoke;
+  margin: auto;
+  padding: 8px;
+}
+
+.container {
+  /* border: 1px dashed red; */
+  width: 500px;
+  margin: auto;
+  padding-top: 50px;
+  position: relative;
+}
+
+.intro h1 {
+  width: 300px;
+  padding-bottom: 20px;
+}
+
+.intro p {
+  width: 300px;
+  font-size: 10px;
+  line-height: 1.5;
+  padding-bottom: 30px;
+}
+
+.intro img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  position: absolute;
+  right: 10px;
+  top: 60px;
+}
+
+.DR {
+  background-color: aquamarine;
+  padding: 5px;
+  padding-inline: 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 12px;
+  font: 700;
+  cursor: pointer;
+  color: aliceblue;
+}
+
+.recent {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 60px;
+  font-size: 13px;
+  color: rgb(124, 178, 160);
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.context1 {
+  margin: 10px;
+  margin-inline: 25px;
+  width: 200px;
+  /* border: 1px dashed red; */
+}
+
+.context1 h4 {
+  margin-top: 10px;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.context1 .date1 {
+  font-size: 10px;
+  
+}
+
+.context1 p {
+  margin-top: 10px;
+  font-size: 10px;
+}
+
+.context2 {
+  margin: 10px;
+  margin-inline: 25px;
+  width: 200px;
+  /* border: 1px dashed red; */
+}
+
+.context2 h4 {
+  margin-top: 10px;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.context2 .date2 {
+  font-size: 10px;
+}
+
+.context2 p {
+  margin-top: 10px;
+  font-size: 10px;
+}
+
+.context1, .context2 {
+  display: inline-block;   /* make them sit side by side */
+  width: 45%;              /* adjust so they fit in one row */
+  margin: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.context {
+  margin-bottom: 30px;
+}
+
+.featcontext {
+  /* border: 1px dashed red; */
+}
+
+.featcontext .featwork {
+  margin-top: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  color: rgb(124, 178, 160);
+}
+
+/* -------------- */
+
+.featcontext {
+  /* border: 1px dashed red; */
+  margin-top: 20px;
+  padding: 10px;
+}
+
+.featwork {
+  font-size: 13px;
+  font-weight: 700;
+  color: rgb(124, 178, 160);
+  margin-bottom: 15px;
+}
+
+.featitem {
+  display: flex;        /* put children side by side */
+  flex-direction: row;  /* ensure horizontal */
+  align-items: flex-start;
+  gap: 20px;            /* space between img + text */
+  margin-bottom: 12px;
+}
+
+.featitem img {
+  width: 150px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.feattext {
+  flex: 1;              /* let text expand next to img */
+}
+
+.feattext h4 {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.featdate {
+  font-size: 11px;
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.feattext p {
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* ---------------- */
+
+@media (max-width: 768px) {
+  .intro img {
+    position: static;
+    display: block;
+    margin: 0 auto 20px auto;
+  }
+
+  .context1,
+  .context2 {
+    flex: 1 1 100%; /* stack */
+    min-width: 0;
+  }
+
+  .featitem {
+    flex-direction: column; /* stack img above text */
+    align-items: center;
+  }
+
+  .featitem img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+  }
+
+  .feattext {
+    text-align: center;
+  }
+
+  .recent {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+}
